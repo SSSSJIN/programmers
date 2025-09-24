@@ -9,4 +9,5 @@ public class Solution {
         int sum_angle = (angle1 + angle2) % 360;
         System.out.println(sum_angle);
     }
+
 }
